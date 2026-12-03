@@ -2527,7 +2527,7 @@ body,
    ========================================================================== */
 @media (max-width: 980px) {
   .hero-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 2.25rem;
   }
 
@@ -2726,8 +2726,47 @@ body,
   }
 
   .hero-title {
-    font-size: clamp(1.95rem, 8.5vw, 2.4rem);
-    overflow-wrap: break-word;
+    font-size: clamp(1.5rem, 8vw, 2.4rem);
+    overflow-wrap: anywhere;
+  }
+
+  .hero-subtitle {
+    line-height: 1.7;
+  }
+
+  .filter-bar {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    overflow-x: visible;
+    border-radius: 18px;
+  }
+
+  .filter-btn {
+    flex: 1 1 auto;
+    padding: 0.42rem 0.65rem;
+    font-size: 0.78rem;
+  }
+
+  .pertemuan-trigger {
+    gap: 0.7rem;
+    padding: 0.9rem 0.85rem;
+  }
+
+  .pertemuan-body {
+    padding: 0 0.85rem 1rem;
+  }
+
+  .pertemuan-summary,
+  .pertemuan-reflection {
+    padding: 1rem;
+  }
+
+  .course-card {
+    padding: 1.15rem;
+  }
+
+  .lecturer-card {
+    padding: 1rem;
   }
 
   .section-title {
