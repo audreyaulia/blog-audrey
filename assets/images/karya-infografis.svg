@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F2EFE8"/>
+  <rect x="28" y="28" width="744" height="444" stroke="#C7B8A6" stroke-width="1.5"/>
+  <!-- Minimalist editorial infographic blocks -->
+  <rect x="86" y="88" width="210" height="324" fill="#1F2A44"/>
+  <circle cx="191" cy="186" r="52" stroke="#F2EFE8" stroke-width="8" stroke-dasharray="235 95"/>
+  <circle cx="191" cy="186" r="52" stroke="#B46A55" stroke-width="8" stroke-dasharray="95 235" stroke-dashoffset="-235"/>
+  <rect x="122" y="282" width="138" height="8" fill="#F2EFE8"/>
+  <rect x="122" y="304" width="104" height="6" fill="#C7B8A6"/>
+  <rect x="122" y="322" width="122" height="6" fill="#C7B8A6" fill-opacity="0.6"/>
+  <!-- Right chart cards -->
+  <rect x="328" y="88" width="386" height="148" fill="#E8E1D5"/>
+  <rect x="364" y="182" width="34" height="34" fill="#1F2A44"/>
+  <rect x="418" y="154" width="34" height="62" fill="#1F2A44"/>
+  <rect x="472" y="128" width="34" height="88" fill="#B46A55"/>
+  <rect x="526" y="146" width="34" height="70" fill="#0B1320"/>
+  <rect x="580" y="116" width="34" height="100" fill="#B46A55" fill-opacity="0.75"/>
+  <rect x="634" y="162" width="34" height="54" fill="#C7B8A6"/>
+  <!-- Lower strip -->
+  <rect x="328" y="264" width="182" height="148" fill="#B46A55"/>
+  <text x="419" y="348" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#F2EFE8">78%</text>
+  <rect x="532" y="264" width="182" height="148" fill="#0B1320"/>
+  <text x="623" y="336" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#C7B8A6" letter-spacing="2.5">INFOGRAFIS</text>
+  <text x="623" y="360" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#F2EFE8">Visual Data</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#E6DFD3"/>
+  <rect x="28" y="28" width="744" height="444" stroke="#1F2A44" stroke-opacity="0.22" stroke-width="1.2"/>
+  <!-- Editorial journal spread -->
+  <rect x="110" y="96" width="286" height="308" fill="#F2EFE8" stroke="#C7B8A6" stroke-width="1.5"/>
+  <rect x="404" y="96" width="286" height="308" fill="#F2EFE8" stroke="#C7B8A6" stroke-width="1.5"/>
+  <!-- Left page -->
+  <text x="148" y="168" font-family="Georgia, serif" font-size="54" fill="#B46A55">“</text>
+  <rect x="148" y="182" width="196" height="10" fill="#0B1320"/>
+  <rect x="148" y="204" width="160" height="10" fill="#0B1320"/>
+  <rect x="148" y="236" width="206" height="6" fill="#1F2A44" fill-opacity="0.4"/>
+  <rect x="148" y="254" width="188" height="6" fill="#1F2A44" fill-opacity="0.4"/>
+  <rect x="148" y="272" width="200" height="6" fill="#1F2A44" fill-opacity="0.4"/>
+  <rect x="148" y="340" width="90" height="4" fill="#B46A55"/>
+  <!-- Right page -->
+  <rect x="442" y="136" width="210" height="96" fill="#1F2A44"/>
+  <line x1="468" y1="184" x2="626" y2="184" stroke="#C7B8A6" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="442" y="256" width="210" height="6" fill="#1F2A44" fill-opacity="0.35"/>
+  <rect x="442" y="274" width="194" height="6" fill="#1F2A44" fill-opacity="0.35"/>
+  <rect x="442" y="292" width="202" height="6" fill="#1F2A44" fill-opacity="0.35"/>
+  <rect x="442" y="310" width="144" height="6" fill="#1F2A44" fill-opacity="0.35"/>
+  <text x="400" y="446" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#1F2A44" letter-spacing="3.5">MAKALAH PENELITIAN</text>
+</svg>

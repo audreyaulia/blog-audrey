@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#1F2A44"/>
+  <rect x="28" y="28" width="744" height="444" stroke="#C7B8A6" stroke-opacity="0.32" stroke-width="1.2"/>
+  <!-- Editorial essay / campaign poster -->
+  <rect x="180" y="76" width="440" height="348" fill="#F2EFE8"/>
+  <rect x="218" y="114" width="364" height="156" fill="#B46A55"/>
+  <circle cx="400" cy="192" r="52" stroke="#F2EFE8" stroke-width="1.5"/>
+  <path d="M376 192H424M400 168V216" stroke="#F2EFE8" stroke-width="1.5"/>
+  <rect x="218" y="298" width="230" height="12" fill="#0B1320"/>
+  <rect x="218" y="324" width="352" height="6" fill="#1F2A44" fill-opacity="0.4"/>
+  <rect x="218" y="342" width="320" height="6" fill="#1F2A44" fill-opacity="0.4"/>
+  <rect x="218" y="368" width="110" height="22" fill="#C7B8A6" fill-opacity="0.55"/>
+  <text x="400" y="456" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#C7B8A6" letter-spacing="3.5">ESAI OPINI &amp; KAMPANYE DIGITAL</text>
+</svg>
